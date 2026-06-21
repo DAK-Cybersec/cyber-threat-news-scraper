@@ -1,0 +1,21 @@
+
+192.168.1.1 - Failed login
+192.168.1.1 - Failed login
+10.0.0.5 - Failed login
+EMAIL: urgent verify your account click here
+EMAIL: hello this is normal message
+=========================================
+Threat Intelligence Scan Log - 2026-06-21 20:27:11
+Total Threats Evaluated: 73710
+High-Risk URLs Flagged: 8301
+=========================================
+1. https://paperrig.com/downloads/v2.zip
+2. https://paperrig.com/downloads/soundpack.zip
+3. http://91.92.242.236/files-129312398/files/file_03e1dd22b8ec149f.exe
+4. https://45.94.31.253/bin/support.client.exe
+5. https://45.94.31.253/Bin/ScreenConnect.ClientSetup.exe
+6. https://124.198.132.39/Bin/ScreenConnect.ClientSetup.exe
+7. https://124.198.132.39/bin/support.client.exe
+8. http://178.16.54.109/lmix.exe
+9. http://91.92.242.236/files-129312398/files/file_3ea5e472e881dbd0.exe
+10. http://91.92.242.236/files-129312398/files/file_302a59396fd6bb59.exe
